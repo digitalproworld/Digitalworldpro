@@ -33,7 +33,7 @@ def slug_for(item):
     return s or "post"
 
 def main():
-    req = urllib.request.Request(os.environ["FEED_URL"], headers={"User-Agent": "blog-sync"})
+    req = urllib.request.Request(os.environ["FEED_URL"].strip(), headers={"User-Agent": "Mozilla/5.0 (compatible; blog-sync)", "Accept": "application/feed+json, application/json"})
     with urllib.request.urlopen(req, timeout=60) as r:
         items = json.load(r).get("items", [])
     if not items:
