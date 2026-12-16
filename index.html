@@ -673,6 +673,7 @@ footer { background: var(--dark); border-top: 1px solid rgba(0,180,216,0.1); pad
           <h3>Landscaping Company</h3>
           <p>Image-led site with a project gallery, a 4-step process, and a free estimate form that captures project details up front.</p>
           <a href="/demos/landscaping.html" target="_blank" rel="noopener" class="work-demo">View Live Demo →</a>
+          <a href="/work/landscaping-website.html" class="work-demo">See the landscaping website walkthrough →</a>
         </div>
       </article>
     </div>
@@ -1001,7 +1002,11 @@ document.getElementById('contactForm').addEventListener('submit', async function
   btn.textContent = 'Sending...'; btn.disabled = true;
   try {
     const res = await fetch(this.action, { method:'POST', body:new FormData(this), headers:{'Accept':'application/json'} });
-    if (res.ok) { this.style.display='none'; document.getElementById('successMsg').style.display='block'; }
+    if (res.ok) {
+      this.style.display='none';
+      document.getElementById('successMsg').style.display='block';
+      if (typeof window.gtag === 'function') window.gtag('event', 'generate_lead', { lead_source: 'website_contact_form' });
+    }
     else { btn.textContent='Error — please email us'; btn.style.background='#e11d48'; btn.disabled=false; }
   } catch { btn.textContent='Error — please email us'; btn.style.background='#e11d48'; btn.disabled=false; }
 });
@@ -1032,6 +1037,7 @@ document.querySelectorAll('.price-cta[data-package]').forEach(function(a){
   });
 });
 </script>
+<script src="/lead-tracking.js" defer></script>
 <script src="/chat-widget.js" defer></script>
 </body>
 </html>
