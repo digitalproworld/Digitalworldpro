@@ -74,6 +74,7 @@
   .lead-gate input:focus{outline:none;border-color:var(--cyan)}
   .gate-btn{width:100%;background:linear-gradient(135deg,var(--cyan),var(--mint));color:var(--dark);border:none;border-radius:10px;padding:15px;font-family:var(--sora);font-weight:700;font-size:15px;cursor:pointer;margin-top:4px}
   .gate-btn:disabled{opacity:.6;cursor:not-allowed}
+  #leadError:not(:empty){color:#ffb1b1;text-align:center;font-size:13px;margin-top:8px}
   .thanks{background:rgba(2,195,154,.08);border:1px solid rgba(2,195,154,.3);border-radius:16px;padding:30px 22px;margin-top:20px;text-align:center}
   .err{display:none;background:rgba(224,82,96,.15);border:1px solid var(--bad);color:#ffd5d9;border-radius:10px;padding:14px;text-align:center;font-size:14px;max-width:540px;margin:16px auto 0}
   .disclaimer{font-size:11.5px;color:var(--slate);text-align:center;margin-top:18px;line-height:1.5;max-width:520px;margin-left:auto;margin-right:auto}
@@ -131,6 +132,7 @@
       <div class="fg"><label>Email</label><input id="l-email" type="email" placeholder="john@email.com"/></div>
       <div class="fg"><label>Phone</label><input id="l-phone" type="tel" placeholder="(484) 000-0000"/></div>
       <button class="gate-btn" id="gateBtn" onclick="submitLead()">Send Me My Full Report →</button>
+      <p id="leadError" role="alert"></p>
       <p style="font-size:11.5px;color:var(--slate);text-align:center;margin-top:12px">🔒 No spam. We'll reach out with your personalized results.</p>
     </div>
 
@@ -187,6 +189,7 @@
     // reset gate/thanks visibility
     $('leadGate').style.display='block';
     $('thanks').style.display='none';
+    $('leadError').textContent='';
     $('resUrl').textContent='🔗 '+data.url;
     $('scoreSummary').textContent=data.summary||'';
     $('resNote').textContent=data.note||'';
@@ -213,7 +216,11 @@
     const phone=$('l-phone').value.trim();
     const biz=$('l-biz').value.trim();
     if(!name||(!email&&!phone)){alert('Please add your name and an email or phone so we can send your report.');return;}
-    $('gateBtn').disabled=true;$('gateBtn').textContent='Sending…';
+    const button=$('gateBtn');
+    const error=$('leadError');
+    if(button.disabled)return;
+    error.textContent='';
+    button.disabled=true;button.textContent='Sending…';
 
     // build the FULL detailed report text (this goes to YOU, not shown to customer)
     let detail='';
@@ -233,9 +240,17 @@
     payload.append('Scanned Website',lastScan?lastScan.url:'(unknown)');
     payload.append('Score',(lastScan?lastScan.overall:'?')+'/100');
     payload.append('Full Report',detail);
+    const scanAtSubmit=lastScan;
     try{
-      await fetch(FORMSPREE,{method:'POST',body:payload,headers:{'Accept':'application/json'}});
-    }catch(e){/* still show thanks */}
+      const response=await fetch(FORMSPREE,{method:'POST',body:payload,headers:{'Accept':'application/json'}});
+      if(!response.ok)throw new Error('Report request failed');
+    }catch(e){
+      if(lastScan!==scanAtSubmit)return;
+      error.textContent="We couldn't confirm your report request. Please try again.";
+      button.disabled=false;button.textContent='Send Me My Full Report →';
+      return;
+    }
+    if(lastScan!==scanAtSubmit)return;
     // show thank-you; details are NOT revealed to the customer
     $('leadGate').style.display='none';
     $('thanks').style.display='block';
@@ -243,7 +258,7 @@
   }
 
   function esc(s){return(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
-  function resetScan(){show('hero');$('urlInput').value='';$('gateBtn').disabled=false;$('gateBtn').textContent='Send Me My Full Report →';}
+  function resetScan(){lastScan=null;show('hero');$('urlInput').value='';$('gateBtn').disabled=false;$('gateBtn').textContent='Send Me My Full Report →';}
 
 </script>
   <!-- SITE FOOTER / DISCLAIMER -->
