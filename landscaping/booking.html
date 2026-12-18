@@ -44,6 +44,6 @@ const heading=receipt.querySelector('h2');
 f.onsubmit=e=>{e.preventDefault();const when=new Date(date.value+'T12:00:00Z').toLocaleDateString('en-US',{dateStyle:'full',timeZone:'UTC'});
 el('summary').textContent=[svc.selectedOptions[0].text+' · Free visit',when+' at '+f.elements.slot.value+' ET',el('street').value+', '+el('town').value+', PA','',el('who').value,el('email').value,el('notes').value].join('\n');
 f.hidden=true;receipt.hidden=false;heading.focus()};
-el('finish').onclick=()=>{heading.textContent='Demo complete';el('msg').textContent='Sample visit created. No appointment was reserved or sent.';el('finish').hidden=true;el('save').hidden=false;el('save').href='data:text/plain;charset=utf-8,'+encodeURIComponent('Vale &amp; Grove — Sample only. No appointment booked.\n\n'+el('summary').textContent);heading.focus()};
+el('finish').onclick=()=>{heading.textContent='Demo complete';el('msg').textContent='Sample visit created. No appointment was reserved or sent.';el('finish').hidden=true;el('save').hidden=false;el('save').href='data:text/plain;charset=utf-8,'+encodeURIComponent('Vale & Grove — Sample only. No appointment booked.\n\n'+el('summary').textContent);heading.focus()};
 el('edit').onclick=()=>{receipt.hidden=true;f.hidden=false;el('finish').hidden=false;el('save').hidden=true;heading.textContent='Review your visit';el('msg').textContent='This preview won’t reserve a time or send an email.';svc.focus()};
 </script></body></html>
