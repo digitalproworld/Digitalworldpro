@@ -21,14 +21,16 @@ dialog{border:0;color:inherit;background:var(--bg);width:min(94%,560px);max-heig
 nav a[aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:8px;text-decoration-color:#73974a}.h nav a[aria-current]{text-decoration-color:var(--pop)}
 .inner{padding:clamp(40px,5vw,80px) 0}.inner h1,.h .inner h1{font-size:clamp(44px,5.7vw,86px);margin:20px 0}.inner p{max-width:550px}.inner .crop{aspect-ratio:1.84}.inner .crop img{animation:drift 14s ease-in-out infinite alternate}.inner .text{margin-top:18px}.list{display:grid;grid-template-columns:1fr 1fr;column-gap:6%}.item{padding:35px 0;border-top:1px solid #788c8066;display:flex;flex-direction:column;align-items:start}.item h2{font-size:36px}.h .item h2{font-size:44px}.item p{font-size:16px}.faq{max-width:840px}.faq details{padding:20px 0;border-top:1px solid #73847855}.faq summary{font-size:18px;cursor:pointer;font-weight:bold}.faq p{margin:12px 0 0}.sub{margin-top:32px}.sub svg{vertical-align:middle}.inner .calc{min-width:0}
 @media(max-width:740px){.list{grid-template-columns:1fr}.inner .crop{grid-row:1;aspect-ratio:2}.inner.split{gap:23px}.inner h1,.h .inner h1{margin:14px 0}.inner .text{margin-top:0}.inner p{margin-bottom:14px}.item{padding:26px 0}.faq summary{font-size:16px}}
+.territory iframe{width:100%;height:clamp(300px,28vw,420px);border:0;border-radius:var(--radius);background:var(--light)}.sceneButtons{display:flex;align-items:center;flex-wrap:wrap;gap:18px}.sceneButtons .text{margin:0}.stage{background:radial-gradient(ellipse at 50% 59%,#2436104a,transparent 59%),var(--light);border-radius:var(--radius)}#plot{display:block;cursor:grab;aspect-ratio:1.339;width:100%;height:auto;touch-action:pan-y;filter:drop-shadow(0 14px 10px #19251f30)}#plot:active{cursor:grabbing}.model{grid-template-columns:36% 60%;gap:4%}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:4%;margin:42px auto 16px}.steps>div{border-top:1px solid #779383;padding-top:22px}.steps b{font:var(--wt) 24px Head}.steps p{font-size:16px}.steps h3{margin-top:12px}.sub a{text-decoration:underline}.territory .text{text-align:left}
+@media(max-width:740px){.steps,.model{grid-template-columns:100%;gap:16px}.sceneButtons{gap:14px}.sceneButtons .btn{padding:0 15px}.stage{grid-row:1}.model{gap:28px}}
 </style></head>
-<body class="d"><header><div class="wrap bar"><a href="./" class="logo"><svg class="mark" viewBox="0 0 50 55"><path fill="#729340" d="M23 41Q-2 34 3 8Q30 18 23 41"/><path fill="currentColor" d="M25 52Q18 9 46 2Q51 36 29 40L39 15Q28 30 25 52"/></svg><span>D&amp;Y<small>LANDSCAPING &amp; LAWNCARE</small></span></a><nav><a href="./" aria-current="page">Home</a><a href="services.html">Services</a><a href="estimate.html">Pricing & booking</a><a href="#contact">Contact</a></nav><a class="call" aria-label="Call (610) 712-0898" href="tel:+16107120898"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h3l2 5-3 2c1 3 3 5 6 6l2-3 5 2v3c0 2-2 3-4 3C10 20 4 14 3 7c0-2 1-4 3-4Z"/></svg> <span>(610) 712-0898</span></a><button class="btn" data-book>Book a visit <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button><button id="menu" aria-label="Menu" aria-expanded="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div></header>
+<body class="d"><header><div class="wrap bar"><a href="./" class="logo"><svg class="mark" viewBox="0 0 50 55"><path fill="#729340" d="M23 41Q-2 34 3 8Q30 18 23 41"/><path fill="currentColor" d="M25 52Q18 9 46 2Q51 36 29 40L39 15Q28 30 25 52"/></svg><span>D&amp;Y<small>LANDSCAPING &amp; LAWNCARE</small></span></a><nav><a href="./" aria-current="page">Home</a><a href="services.html">Services</a><a href="estimate.html">Pricing & booking</a><a href="contact.html">Contact</a></nav><a class="call" aria-label="Call (610) 712-0898" href="tel:+16107120898"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h3l2 5-3 2c1 3 3 5 6 6l2-3 5 2v3c0 2-2 3-4 3C10 20 4 14 3 7c0-2 1-4 3-4Z"/></svg> <span>(610) 712-0898</span></a><button class="btn" data-book>Book a visit <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button><button id="menu" aria-label="Menu" aria-expanded="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div></header>
 <main id="home"><section class="hero"><div class="gallery"><img class="slide shown" data-img="0" alt=""><img class="slide " data-img="2" alt=""><img class="slide " data-img="1" alt=""></div><div class="wrap cover"><div class="tag">ALLENTOWN & THE LEHIGH VALLEY</div><h1>Come home to<br><em>a better yard.</em></h1><p>Thoughtful landscaping and dependable lawn care for homes and businesses across the Lehigh Valley.</p><div class="row"><a class="btn" href="estimate.html">Get a free estimate <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a><a class="ghost" href="services.html">Explore services <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div></div>
 <div class="wrap heroFoot"><div class="controls"><button id="pause" aria-label="Pause slideshow">Ⅱ</button><span id="seq">01</span><button class="on" aria-label="Photo 1"></button><button aria-label="Photo 2"></button><button aria-label="Photo 3"></button><span>03</span></div><span class="caption"></span></div></section>
 <div class="trust"><div class="wrap"><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg>Based in Allentown</span><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 16 8M6 18C-1 4 15 7 21 2c-1 9-1 21-15 16Z"/></svg>Residential & commercial</span><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v16H3zM7 3v4m10-4v4M3 10h18m-12 5 2 2 4-4"/></svg>Seasonal & recurring care</span></div></div>
 <section class="wrap block" id="services"><div class="tag">OUR SERVICES</div><h2>Care for every corner.</h2><div class="cards"><article><div class="crop"><img data-img="1" alt="Garden design"></div><h3>Garden design</h3><p>Plantings, fresh mulch and clean edges that bring shape and color to your beds.</p><a class="text" href="estimate.html?service=0">Estimate cost <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></article><article><div class="crop"><img data-img="2" alt="Lawn care"></div><h3>Lawn care</h3><p>Routine mowing, trimming and edging to keep your lawn looking its best.</p><a class="text" href="estimate.html?service=1">Estimate cost <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></article><article><div class="crop"><img data-img="4" alt="Yard cleanups"></div><h3>Yard cleanups</h3><p>Reclaim overgrown beds, clear leaves and trim shrubs before the next season.</p><a class="text" href="estimate.html?service=2">Estimate cost <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></article></div><a class="text sub" href="services.html">View all services <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></section>
 <div class="tint"><section class="wrap block split" id="feature"><div class="compare"><img data-img="4" alt="Freshly landscaped entrance"><img data-img="3" alt="Overgrown entrance"><span>Before</span><span>After</span><b>↔</b><input id="slider" type="range" aria-label="Before and after photo comparison" value="48"></div><div><label class="tag">BEFORE &amp; AFTER</label><h2>Room to grow.</h2><p>Drag across the garden to see how a clear path, fresh borders and a few carefully placed shrubs change the whole entrance.</p><a class="btn" href="estimate.html?service=0">Plan my garden <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div></section></div>
-<section id="contact"><div class="wrap block split"><div><div class="tag">Allentown, PENNSYLVANIA</div><h2>Let’s talk about your yard.</h2><p>Serving Allentown, Bethlehem, Whitehall, Northampton and nearby Lehigh Valley towns.</p><div class="row"><a href="tel:+16107120898" class="btn"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h3l2 5-3 2c1 3 3 5 6 6l2-3 5 2v3c0 2-2 3-4 3C10 20 4 14 3 7c0-2 1-4 3-4Z"/></svg> (610) 712-0898</a><a class="ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Allentown+PA"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg> Area map</a></div><div class="email"></div></div>
+<section class="wrap split block model"><div><div class="tag">INTERACTIVE 3D / SAMPLE PROPERTY</div><h2>Walk around the garden.</h2><p>Look at the entrance from both sides. See how the planting beds frame the path and how the evergreens give the garden shape in winter.</p><p class="note">Drag the model or use the left and right arrow keys.</p><div class="sceneButtons"><button id="season" class="btn">Switch season</button><button id="turn" class="text">Pause rotation</button></div></div><div class="stage"><canvas id="plot" tabindex="0" aria-label="Rotating 3D property. Use arrow keys to rotate."></canvas></div></section><div class="tint"><section class="wrap block"><div class="tag">GETTING STARTED</div><h2>Your first garden visit.</h2><div class="steps"><div><b>01</b><h3>Show us the space</h3><p>Take a photo from the street or patio so we can see the full yard.</p></div><div><b>02</b><h3>Tell us what to keep</h3><p>Note favorite plants, play areas and spots that need more privacy.</p></div><div><b>03</b><h3>Choose a visit</h3><p>Pick a time to walk through the yard and discuss the work together.</p></div></div><a class="btn" href="estimate.html">Explore pricing &amp; booking <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></section></div><section class="wrap block split territory"><div><div class="tag">SERVICE AREA</div><h2>Based in Allentown.</h2><p>Serving Allentown, Bethlehem, Whitehall, Northampton and nearby Lehigh Valley towns. Call with your street and town to check availability for your property.</p><a class="text" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Allentown%2C+PA"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg> Open in Google Maps <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div><iframe title="Google Maps of Allentown, PA service area" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Allentown%2C%20PA&amp;z=11&amp;output=embed"></iframe></section><section id="contact"><div class="wrap block split"><div><div class="tag">Allentown, PENNSYLVANIA</div><h2>Let’s talk about your yard.</h2><p>Serving Allentown, Bethlehem, Whitehall, Northampton and nearby Lehigh Valley towns.</p><div class="row"><a href="tel:+16107120898" class="btn"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h3l2 5-3 2c1 3 3 5 6 6l2-3 5 2v3c0 2-2 3-4 3C10 20 4 14 3 7c0-2 1-4 3-4Z"/></svg> (610) 712-0898</a><a class="ghost" href="contact.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg> Contact us</a></div><div class="email"></div></div>
 <div class="review"><div class="tag">CUSTOMER FEEDBACK</div><h3>4.9 / 5 <span>★</span></h3><p>Customers highlight David’s communication, careful edging and thorough cleanup.</p><a target="_blank" rel="noopener" href="https://www.bestprosintown.com/pa/allentown/d-y-landscaping-and-painting-/" class="text">See BestProsInTown reviews <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div></div></section></main>
 <footer class="wrap"><b>D&Y Landscaping & Lawncare</b><span>Design preview by Digital World Pro • Lehigh Valley, PA<br>Illustrative photos and pricing. No live bookings.</span></footer>
 <div hidden><section class="wrap block split" id="estimate"><div><div class="tag">INTERACTIVE PRICING</div><h2>Get a ballpark price.</h2><p>Adjust the details to see a sample range. A property visit helps confirm the scope, access and final price.</p><p class="note">Preview only. All rates and visit times are examples.</p><a class="text" href="sms:+16107120898"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h3l2 5-3 2c1 3 3 5 6 6l2-3 5 2v3c0 2-2 3-4 3C10 20 4 14 3 7c0-2 1-4 3-4Z"/></svg> Text us a question</a></div>
@@ -67,6 +69,143 @@ photo.onchange=()=>{let f=photo.files[0];if(!f)return clearPhoto();if(url)URL.re
 let im=new Image(),button=document.createElement('button');im.src=url=URL.createObjectURL(f);im.alt='Property preview';button.type='button';button.textContent='Remove photo';button.onclick=clearPhoto;$('#thumb').replaceChildren(im,button)}
 form.onsubmit=e=>{e.preventDefault();form.hidden=true;$('#receipt').hidden=false;$('#modalTitle').textContent='Your sample request';$('#summary').textContent=[$('#first').value+' · '+$('#email').value,rates[+job.value][0]+' in '+$('#town').value,$('#mini').textContent,new Date(day.value+'T12:00Z').toLocaleDateString('en-US',{dateStyle:'long'})+' · '+$('#slot').value+' ET',$('textarea').value,url?'One photo attached':''].filter(Boolean).join('\n');dia.scrollTop=0}
 $('#done').onclick=()=>{form.reset();clearPhoto();calc();dia.close()}
+
+;(()=>{
+const c=document.querySelector('#plot');if(!c)return
+const sin=Math.sin,cos=Math.cos,pi=Math.PI,turn=document.querySelector('#turn'),season=document.querySelector('#season')
+let seed=4,r=()=>((seed=seed*16807%2147483647)/2147483647),pts=[],winter=h
+function tri(a,b,d,color){
+ const [x,y,z]=b.map((q,i)=>q-a[i]),[u,v,w]=d.map((q,i)=>q-a[i]),nx=y*w-z*v,ny=z*u-x*w,nz=x*v-y*u
+ const l=.68+.4*Math.max(0,(-nx*.48+ny*.78+nz*.39)/(Math.hypot(nx,ny,nz)||1))
+ const col=[color>>16,(color>>8)&255,color&255].map(k=>Math.min(255,k*l))
+ for(let p of [a,b,d])pts.push(...p,...col)
+}
+function quad(a,b,d,e,k){tri(a,b,d,k);tri(a,d,e,k)}
+function box(x,y,z,w,t,d,k){
+ let p=[[-1,1],[1,1],[1,-1],[-1,-1]].map(([i,j])=>[x+i*w/2,y,z+j*d/2]),q=p.map(([i,j,l])=>[i,j+t,l])
+ quad(...q,k);for(let i=0;i<4;i++){let j=(i+1)%4;quad(p[i],p[j],q[j],q[i],k)}
+}
+function orb(x,y,z,a,b,d,k,n=7,m=5,jitter=.1){
+ let prev
+ for(let j=0;j<=m;j++){
+ let u=pi*(j/m-.5),row=[]
+ for(let i=0;i<n;i++){let v=i*2*pi/n+j*.24,t=cos(u)*(1+jitter*(r()-.5))
+ row.push([x+a*t*sin(v),y+b*sin(u),z+d*t*cos(v)])}
+ if(prev)for(let i=0;i<n;i++){let l=(i+1)%n;quad(prev[i],prev[l],row[l],row[i],k)}
+ prev=row}
+}
+function geometry(){
+ pts=[];seed=93
+ const snow=0xf3f9ff,grass=winter?0xdce9f4:0x91b75c,roof=winter?snow:0x445061,wall=h?0x597181:0xffebce,trim=0xfff9e9,glass=winter?0xffcc72:0x395467
+ box(0,-.75,0,13,.62,10,0x70513e);box(0,-.14,0,13,.14,10,grass)
+ for(let i=0;i<13;i++)box(i-6,0,0,1,.012,10,i%2?grass:winter?0xe7f1fe:0xa2c864)
+ function shade(x,z,s){orb(x,.016,z,s,.011,s*.78,winter?0xc0d3e2:0x628944,10,2)}
+ function pine(x,z,t){
+ shade(x,z,t*.28);box(x,0,z,.18,t*.7,.18,0x765134)
+ for(let i=0;i<5;i++){let a=t*(.255-i*.034),y=t*(.16+i*.14)
+ for(let j=0;j<14;j++){let p=(n,b)=>[x+a*b*sin(n*pi/7),y+t*.39*(1-b),z+a*b*cos(n*pi/7)]
+ tri(p(j,1),p(j+1,1),p(0,0),i%2?0x29654e:0x1b513f)
+ if(winter)tri(p(j,.85),p(j+1,.85),[x,y+t*.42,z],snow)
+ }}}
+ function bush(x,z,s){
+ shade(x,z,s*1.15);orb(x,s*.6,z,s,s*.91,s,r()<.5?0x497333:0x30593c,9,6,.23)
+ if(winter)orb(x,s*1.06,z,s*.92,s*.55,s*.89,snow)
+ }
+ function tree(x,z,s){
+ shade(x,z,s*1.5);box(x,0,z,.24,s*2.3,.24,0x624431)
+ for(let i=0;i<19;i++){let theta=i*2.4,b=s*Math.sqrt(i/20),a=s*(.56+r()*.27)
+ orb(x+sin(theta)*b,s*3-b*1.2+r()*.4,z+cos(theta)*b,a,a*1.19,a,[0x8baa32,0x70a338,0xacc846,0x557e28][i%4],8,5,.36)}
+ }
+ for(let [x,z,t] of [[-5.42,-3.8,4],[-3.95,-4.2,3.1],[4.2,-3.97,3.4],[5.53,-3,3.65],[5.4,-.9,2.9]])pine(x,z,t)
+ if(winter)pine(-4.95,-.7,4.9);else tree(-4.85,-.62,1.25)
+ box(0,.025,-1.93,6.65,2.43,3.92,wall)
+ for(let i=0;i<16;i++)box(0,.14+i*.145,.04,6.65,.018,.02,h?0x405667:0xe7cfae)
+ for(let side of [-1,1]){
+ let x=side*3.325
+ tri([x,2.45,-3.9],[x,2.45,.03],[x,3.94,-1.94],wall)
+ for(let z of [-1,-2.86]){box(x,.8,z,.08,1.28,1.03,trim);box(x+side*.04,.88,z,.06,1.13,.88,glass)}
+ for(let z of [.09,-3.94]){
+ let a=side*2.13
+ box(a,.7,z,1.36,1.46,.12,trim);box(a,.8,z,1.18,1.26,.16,glass)
+ box(a,.8,z,.06,1.26,.17,trim);box(a,1.38,z,1.2,.055,.18,trim)
+ for(let j of [-1,1])box(a+j*.84,.68,z,.27,1.51,.11,0x234038)
+ }
+ for(let i=0;i<17;i++){
+ let f=j=>-1.94+side*j*.139,g=j=>4.06-j*.101
+ let a=[-3.62,g(i),f(i)],b=[3.62,g(i),f(i)],d=[3.62,g(i+1),f(i+1)],e=[-3.62,g(i+1),f(i+1)]
+ quad(...(side===1?[e,d,b,a]:[a,b,d,e]),winter?roof:i%2?roof:0x3d4652)
+ }
+ box(0,2.23,fedge(side),7.28,.15,.12,trim)
+ }
+ function fedge(s){return -1.94+s*2.35}
+ box(2.1,2,-2.5,.62,2.37,.64,0x985742);box(2.1,4.37,-2.5,.8,.14,.8,roof)
+ box(0,0,.1,1.28,2.19,.12,trim);box(0,0,.18,1.05,2.07,.08,h?0xf57422:0xa33f30);box(0,1.23,.23,.73,.62,.05,glass)
+ for(let j=0;j<3;j++)box(0,.023,.48+j*.3,1.73,.38-j*.1,.41,0xb7af9d)
+ for(let x of [-.94,.94]){box(x,0,.83,.13,2.26,.14,trim);box(x,.05,.83,.26,.58,.26,0x998c79)}
+ box(0,2.21,.64,2.36,.17,1.29,roof)
+ if(h){
+ box(0,.025,3.13,4.6,.018,3.74,0x586271)
+ for(let x of [-2.38,2.38])for(let i=0;i<24;i++)orb(x,.08,1.4+i*.15,.23,.12+r()*.25,.2,snow)
+ for(let x of [-1.48,1.48]){box(x,.044,3.12,.044,.01,3.7,0xffc372)}
+ }else for(let i=0;i<9;i++)box(.48*sin(i*.38),.025,1.56+i*.4,1.43,.05,.35,i%2?0xd6c5aa:0xe4d9c5)
+ for(let side of [-1,1]){
+ box(2.62*side,.024,.68,3.06,.029,1.22,winter?0xd5e7ed:0x755343)
+ for(let i=0;i<5;i++)bush(side*(1.41+i*.61),.7,.35+r()*.18)
+ for(let j=0;j<10;j++)bush(side*(5.95-.18*r()),4.48-j*.5,.47)
+ for(let i=0;i<7;i++){let x=side*(5.04-i*.28),z=4.12-.31*i
+ bush(x,z,.42)
+ if(!winter)for(let j=0;j<11;j++)orb(x+r()*.61-.3,.58+r()*.2,z+r()*.56-.28,.109,.103,.105,[0xffc968,0xffacc0,0xf9f3ea,0xb299ea][i%4],5,3)}
+ for(let z of [1.64,3,4.45]){let x=side*(h?2.95:1.46)+(h?0:.35)
+ box(x,0,z,.112,.58,.112,0x233b35);box(x,.47,z,.176,.16,.176,0xffdf8f);box(x,.63,z,.22,.042,.22,0x273937)}
+ }
+ if(!winter)tree(4.45,1.65,.91);else pine(4.43,1.52,3)
+ for(let x of [-6.31,6.31]){for(let z=-4.9;z<5;z+=.39)box(x,0,z,.1,1,.353,0xc59461);box(x,.94,0,.19,.09,10,trim)}
+ return new Float32Array(pts)
+}
+let arr=geometry(),angle=-.54,auto=!matchMedia('(prefers-reduced-motion: reduce)').matches,active=false
+const gl=c.getContext('webgl',{antialias:true,alpha:true})
+let ctx,program,buffer,loc
+if(gl){
+ program=gl.createProgram()
+ for(let [type,src] of [[gl.VERTEX_SHADER,'attribute vec3 p,k;uniform vec2 u;varying vec3 col;void main(){float x=p.x*u.x+p.z*u.y,z=p.z*u.x-p.x*u.y,y=p.y-1.2;gl_Position=vec4(x/8.8,(y*.835-z*.55)/6.57,-(z*.835+y*.55)/15.,1.);col=k/255.;}'],[gl.FRAGMENT_SHADER,'precision mediump float; varying vec3 col;void main(){gl_FragColor=vec4(col,1.);}']]){
+ let shader=gl.createShader(type);gl.shaderSource(shader,src);gl.compileShader(shader);gl.attachShader(program,shader)}
+ gl.linkProgram(program);gl.useProgram(program);gl.enable(gl.DEPTH_TEST);buffer=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buffer)
+ ;['p','k'].forEach((a,i)=>{let id=gl.getAttribLocation(program,a);gl.enableVertexAttribArray(id);gl.vertexAttribPointer(id,3,gl.FLOAT,false,24,i*12)})
+ loc=gl.getUniformLocation(program,'u')
+}else ctx=c.getContext('2d')
+function upload(){if(gl)gl.bufferData(gl.ARRAY_BUFFER,arr,gl.STATIC_DRAW)}
+function draw(){
+ let a=cos(angle),b=sin(angle),W=c.width,H=c.height
+ if(gl){gl.viewport(0,0,W,H);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.uniform2f(loc,a,b);gl.drawArrays(gl.TRIANGLES,0,arr.length/6);return}
+ const image=ctx.createImageData(W,H),pixels=new Uint32Array(image.data.buffer),depth=new Float32Array(W*H).fill(-100),s=W/17.6
+ function v(i){let x=arr[i],y=arr[i+1]-1.2,z=arr[i+2],d=z*a-x*b;return [W/2+s*(x*a+z*b),H/2+s*(d*.55-y*.835),d*.835+y*.55]}
+ for(let i=0;i<arr.length;i+=18){
+ const [x,y,z]=v(i),[l,m,n]=v(i+6),[j,k,q]=v(i+12),d=(l-x)*(k-y)-(m-y)*(j-x)
+ if(!d)continue
+ const col=0xff000000|(arr[i+5]<<16)|(arr[i+4]<<8)|arr[i+3],x0=Math.max(0,Math.ceil(Math.min(x,l,j))),x1=Math.min(W-1,Math.max(x,l,j)),y1=Math.min(H-1,Math.max(y,m,k))
+ for(let Y=Math.max(0,Math.ceil(Math.min(y,m,k)));Y<=y1;Y++)for(let X=x0;X<=x1;X++){
+ let u=((X-x)*(k-y)-(Y-y)*(j-x))/d,t=((Y-y)*(l-x)-(X-x)*(m-y))/d
+ if(u<0||t<0||u+t>1)continue
+ let Z=z+u*(n-z)+t*(q-z),id=X+Y*W
+ if(depth[id]<Z){depth[id]=Z;pixels[id]=col}
+ }}
+ ctx.putImageData(image,0,0)
+}
+function size(){c.width=Math.min(gl?2400:1360,Math.max(680,Math.round(c.clientWidth*2.25)));c.height=Math.round(c.width*.747);draw()}
+function state(){turn.textContent=auto?'Pause rotation':'Rotate view';season.textContent=winter?'Show summer':'Show winter'}
+let last=0
+function tick(t){if(!auto||!active)return;if(t-last>(gl?32:95)){angle+=Math.min(105,t-last)*.00017;draw();last=t}requestAnimationFrame(tick)}
+turn.onclick=()=>{auto=!auto;state();if(auto&&active)requestAnimationFrame(tick)}
+season.onclick=()=>{winter=!winter;arr=geometry();upload();draw();state()}
+function rotate(v){auto=false;state();angle+=v;draw()}
+let down=null
+c.onpointerdown=e=>{down=e.clientX;c.setPointerCapture(e.pointerId);rotate(0)}
+c.onpointermove=e=>{if(down!==null){rotate((e.clientX-down)*.009);down=e.clientX}}
+c.onlostpointercapture=()=>down=null
+c.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();rotate(e.key==='ArrowLeft'?-.21:.21)}}
+upload();state();new ResizeObserver(size).observe(c)
+new IntersectionObserver(([e])=>{active=e.isIntersecting;if(active){draw();if(auto)requestAnimationFrame(tick)}}).observe(c)
+})()
 </script></body></html>
 <!--Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
 
