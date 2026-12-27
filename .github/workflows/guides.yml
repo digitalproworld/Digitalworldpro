@@ -1,0 +1,33 @@
+name: Check approved guides
+on:
+  pull_request:
+    paths:
+      - '_editorial/**'
+      - 'blog/**'
+      - 'es/blog/**'
+      - '.github/workflows/guides.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm install --prefix "$RUNNER_TEMP/dwp" --no-audit --no-fund sharp@0.35.6
+      - run: |
+          export NODE_PATH="$RUNNER_TEMP/dwp/node_modules"
+          node _editorial/test.cjs
+          node _editorial/build.cjs
+          test -z "$(git status --porcelain)"
+      - name: Check phone and desktop layout
+        run: |
+          npm install --prefix "$RUNNER_TEMP/dwp" --no-audit --no-fund playwright@1.55.1
+          export NODE_PATH="$RUNNER_TEMP/dwp/node_modules"
+          "$RUNNER_TEMP/dwp/node_modules/.bin/playwright" install chromium
+          node _editorial/layout.cjs
