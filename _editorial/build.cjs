@@ -87,13 +87,14 @@ ${a?`<meta property="og:image" content="${origin}/blog/media/${a.id}/1200.webp">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-HDBLMMJFCK"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-HDBLMMJFCK')</script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800&family=Open+Sans:wght@400;600&display=swap">
-<style>${css}</style></head><body>
+<style>${css}${a?.id==='allentown-website-cost'?read(path.join(__dirname,'allentown-website-cost/article.css')):''}</style></head><body>
 <header><a class="brand" href="/"><img src="/1000064432.jpg" width="36" height="36" alt="">Digital World Pro</a><nav>
 ${link(hub(l),tr('Guides','Guías'))}${link('/#contact',tr('Contact','Contacto'))}<a lang="${other}" href="${route(other)}">${tr('Español','English')}</a></nav></header>
 <main>${body}
 <aside><small>Digital World Pro</small><h2>${tr('How does your website perform?','¿Cómo funciona tu sitio web?')}</h2>
 ${link('/website-scanner.html',tr('Run a free website scan →','Analiza tu sitio gratis (en inglés) →'))}</aside></main>
 <footer>${link('/','Digital World Pro')}<nav>${Object.keys(services).map(k=>link('/'+k+'.html',services[k][i])).join('')}</nav></footer>
+${a?.id==='allentown-website-cost'?'<script>'+read(path.join(__dirname,'allentown-website-cost/calculator.js'))+'</script>':''}
 <script src="/lead-tracking.js" defer></script></body></html>\n`
       write(file(route(l)+'index.html'),html)
     }
@@ -109,10 +110,16 @@ ${posts.length?'<h2>'+tr('Latest guides','Guías recientes')+'</h2>'+cards(posts
 <h2>${tr('Explore our work and services','Ejemplos y servicios en inglés')}</h2><div class="grid">${resources.map(([href,name,d],n)=>`<a class="card" href="${href}"><small>0${n+1} / ${services[Object.keys(services)[n]][i]}</small><h3>${name}</h3><p>${d}</p><b>${tr('Explore','Ver detalles')} →</b></a>`).join('')}</div>`,{'@type':'CollectionPage',name:title,description:desc,hasPart:posts.map(p=>({'@type':'BlogPosting',url:origin+url(p,l),headline:p[l].title}))})
     for(const a of posts){
       const t=a[l], related=posts.filter(b=>b.id!==a.id).sort((x,y)=>Number(y.topic===a.topic)-Number(x.topic===a.topic)).slice(0,2)
-      page(a,t.title,t.description,`<article><div class="hero"><small>${services[a.topic][i]} · ${a.date}</small><h1>${esc(t.title)}</h1><p>${esc(t.intro)}</p></div>${image(a,true)}
+      // Preserve the reviewed bilingual quote calculator on every rebuild.
+      const costGuide=a.id==='allentown-website-cost'
+      const part=name=>read(path.join(__dirname,'allentown-website-cost',name))
+      const story=costGuide
+        ? '<article class="cost">'+part(l+'.html').replace('{{COVER}}',image(a,true))+'</article>'
+        : `<article><div class="hero"><small>${services[a.topic][i]} · ${a.date}</small><h1>${esc(t.title)}</h1><p>${esc(t.intro)}</p></div>${image(a,true)}
 ${t.sections.map(s=>`<h2>${esc(s.heading)}</h2>${s.paragraphs.map(p=>'<p>'+esc(p)+'</p>').join('')}`).join('')}
 <p>${link('/'+a.topic+'.html',services[a.topic][i]+' · Digital World Pro →')}</p>
-<h2>${tr('Sources','Fuentes')}</h2><ul>${t.sources.map(s=>'<li>'+link(s.url,s.label)+'</li>').join('')}</ul></article>
+<h2>${tr('Sources','Fuentes')}</h2><ul>${t.sources.map(s=>'<li>'+link(s.url,s.label)+'</li>').join('')}</ul></article>`
+      page(a,t.title,t.description,`${story}
 ${related.length?'<h2>'+tr('Related guides','Otras guías')+'</h2>'+cards(related):''}`,
       {'@type':'BlogPosting',headline:t.title,description:t.description,datePublished:a.date,mainEntityOfPage:origin+url(a,l),author:{'@type':'Organization',name:'Digital World Pro',url:origin+'/'},image:origin+'/blog/media/'+a.id+'/1200.webp'})
     }
