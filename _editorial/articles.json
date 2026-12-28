@@ -1,5 +1,169 @@
 [
   {
+    "id": "lehigh-valley-service-area-profiles",
+    "topic": "local-seo",
+    "date": "2026-12-28",
+    "en": {
+      "approved": true,
+      "slug": "google-business-profile-multiple-cities-lehigh-valley",
+      "title": "Do I need a Google Business Profile for each Lehigh Valley city?",
+      "description": "Serving Allentown, Bethlehem and Easton? Learn when one Google Business Profile is enough, when a second qualifies and what to ask before paying for local SEO.",
+      "alt": "Lehigh Valley landscaper checking a map on a phone beside a van loaded with garden tools.",
+      "sources": [
+        {
+          "label": "Google · Business representation guidelines",
+          "url": "https://support.google.com/business/answer/3038177?hl=en"
+        },
+        {
+          "label": "Google · Service areas and hybrid businesses",
+          "url": "https://support.google.com/business/answer/9157481?hl=en"
+        },
+        {
+          "label": "Google · How local ranking works",
+          "url": "https://support.google.com/business/answer/7091"
+        },
+        {
+          "label": "Digital World Pro · Local SEO and Google Maps",
+          "url": "https://digitalworldpro.online/local-seo.html"
+        }
+      ],
+      "ratings": {
+        "keyword": 9,
+        "intent": 15,
+        "originality": 18,
+        "metadata": 10,
+        "headings": 5,
+        "internal": 10,
+        "sources": 5,
+        "image": 5,
+        "local": 9,
+        "schema": 4,
+        "clarity": 5
+      },
+      "intro": "Usually, one Google Business Profile is enough. If your crew leaves one Allentown base and works at customers’ homes in Bethlehem and Easton, list the places you serve on that profile. Before you pay for a second listing, ask which separate operation it would represent.",
+      "sections": [
+        {
+          "heading": "What exactly are you buying for each city?",
+          "paragraphs": [
+            "Imagine a landscaper comparing two local SEO proposals. One includes three Google profiles. The other includes one profile and a website update explaining where the crew takes new jobs. Both proposals say “three cities covered.” Only one explains how a homeowner gets an estimate.",
+            "Ask the first agency to draw three dots on a map and tell you who starts work at each one. If two dots mark customers’ neighborhoods, you’ve identified two service areas. You haven’t found two more branches."
+          ]
+        },
+        {
+          "heading": "When does another location qualify?",
+          "paragraphs": [
+            "Google’s guidelines allow a profile for each real service location when each has separate staff and a separate service area. A second truck leaving the same yard doesn’t establish a new location. A rented mailing address where nobody runs the business doesn’t qualify either.",
+            "Now suppose an Easton team works from its own operating base, with its own staff and a distinct territory. That’s a reason to assess a second profile. Ask the agency to document the base, the people assigned there and the territory before including another listing in the quote.",
+            "If you work from home and customers never visit, hide the address from the public. A business that also welcomes customers at a staffed, permanently signed storefront during posted hours can show that location and list the areas it serves."
+          ]
+        },
+        {
+          "heading": "Which towns should you add?",
+          "paragraphs": [
+            "Google lets you name up to 20 service areas using cities, ZIP codes or other supported areas. Its general guideline is to keep the outer boundary within about two hours’ drive of the base. Treat that as a limit to consider. Your profitable route may be much shorter.",
+            "Look at the last ten estimate requests. Beside each town, write the job requested and whether you would take it again. A crew might offer weekly mowing in Allentown and Bethlehem but accept only full-day cleanups in Easton. A city name alone can’t explain that difference.",
+            "Here’s sample copy for that crew’s estimate form. “Need weekly mowing? We’re taking new lawns in Allentown and Bethlehem. For Easton cleanups, send your ZIP code and two yard photos so we can check the next available date.” Use only commitments your crew can keep."
+          ]
+        },
+        {
+          "heading": "Will adding Easton improve your Maps ranking?",
+          "paragraphs": [
+            "Adding Easton tells customers you work there. Google also weighs relevance, distance and prominence. The service area setting can’t promise a particular position for a homeowner searching across town.",
+            "Test the part you control. Open your profile’s website link on a phone and pretend you need an Easton cleanup. Can you tell whether the crew takes that job, what information to send and how to request a date? If the page only says “Serving the Lehigh Valley,” start there."
+          ]
+        },
+        {
+          "heading": "What should a local SEO quote include?",
+          "paragraphs": [
+            "Request two separate line items. The first should cover a review of the existing profile, address visibility and service areas. The second should identify the exact website page, proposed wording and changes to the estimate form. Ask which tasks recur each month and what you’ll receive as evidence.",
+            "For the next month, record the town, service, inquiry source and outcome for each request. If Easton homeowners keep asking for mowing you don’t offer, make the restriction clearer. If qualified cleanup requests arrive but nobody follows up, fix the handoff before buying more visibility.",
+            "To see what a customer reaches from Google, run Digital World Pro’s free website scan on the linked page. For help comparing a proposal, review our local SEO services and bring the quote and your actual route list to a free strategy call."
+          ]
+        }
+      ]
+    },
+    "es": {
+      "approved": true,
+      "slug": "perfil-google-varias-ciudades-lehigh-valley",
+      "title": "¿Necesito un perfil de Google por cada ciudad de Lehigh Valley?",
+      "description": "¿Trabajas en Allentown, Bethlehem y Easton? Aprende cuándo basta un perfil de Google, cuándo abrir otro y qué pedirle a una agencia de SEO local.",
+      "alt": "Jardinero de Lehigh Valley consulta un mapa en el teléfono junto a una camioneta con herramientas.",
+      "sources": [
+        {
+          "label": "Google · Reglas para representar a tu empresa",
+          "url": "https://support.google.com/business/answer/3038177?hl=es"
+        },
+        {
+          "label": "Google · Cómo definir las zonas de servicio",
+          "url": "https://support.google.com/business/answer/9157481?hl=es"
+        },
+        {
+          "label": "Google · Cómo funciona el posicionamiento local",
+          "url": "https://support.google.com/business/answer/7091?hl=es"
+        },
+        {
+          "label": "Digital World Pro · SEO local (en inglés)",
+          "url": "https://digitalworldpro.online/local-seo.html"
+        }
+      ],
+      "ratings": {
+        "keyword": 9,
+        "intent": 15,
+        "originality": 18,
+        "metadata": 10,
+        "headings": 5,
+        "internal": 10,
+        "sources": 5,
+        "image": 5,
+        "local": 9,
+        "schema": 4,
+        "clarity": 5
+      },
+      "intro": "Si tu cuadrilla sale de una sola base en Allentown y trabaja a domicilio en Bethlehem y Easton, por lo general basta un Perfil de Negocio de Google. Incluye las ciudades donde atiendes a tus clientes. Antes de pagar por otro perfil, pide que te expliquen qué sucursal lo justifica.",
+      "sections": [
+        {
+          "heading": "¿Qué incluye la propuesta para tres ciudades?",
+          "paragraphs": [
+            "Imagina que tienes un negocio de jardinería. Una agencia te ofrece abrir tres perfiles en Google Maps. Otra propone revisar el perfil que ya tienes y aclarar en la página de estimados qué trabajos aceptas en cada ciudad. Las dos dicen que cubrirán las tres ciudades. ¿Cómo comparas las ofertas?",
+            "Pídele a la primera agencia que marque las tres ubicaciones en un mapa. Pregunta quién sale a trabajar desde cada una. Si dos puntos indican dónde viven tus clientes, ya identificaste dos zonas de servicio. Tu negocio sigue teniendo una sola base."
+          ]
+        },
+        {
+          "heading": "¿Cuándo tiene sentido abrir otro perfil?",
+          "paragraphs": [
+            "Google permite un perfil por cada ubicación real de una empresa de servicios cuando cada una cuenta con personal propio y una zona de servicio distinta. Comprar otra camioneta para la misma cuadrilla no crea una sucursal. Tampoco cumple los requisitos una oficina virtual que solo usas para recibir correo.",
+            "El caso cambia si tienes una base en Easton desde donde sale otro equipo que atiende su propia zona. Antes de cotizar un segundo perfil, la agencia debería poder explicar dónde opera esa cuadrilla, quién trabaja allí y qué territorio cubre.",
+            "Si administras el negocio desde casa y nunca recibes clientes allí, oculta la dirección al público. Si además de trabajar a domicilio atiendes a clientes en un local con letrero permanente y personal disponible durante el horario publicado, puedes mostrar la dirección y las zonas que cubres."
+          ]
+        },
+        {
+          "heading": "Cómo decidir qué ciudades incluir",
+          "paragraphs": [
+            "Google permite agregar hasta 20 zonas de servicio por ciudad, código postal u otra área admitida. Como pauta general, el límite de la zona debería quedar a unas dos horas en auto como máximo desde tu base. Para un corte de césped semanal, quizá solo te convenga manejar una fracción de ese tiempo.",
+            "Revisa las últimas diez solicitudes de estimado. Anota la ciudad, el tipo de trabajo y si volverías a aceptar un encargo similar. Tal vez puedas cortar césped todas las semanas en Allentown y Bethlehem, pero solo te convenga ir a Easton para una limpieza de patio de día completo.",
+            "En ese caso, junto al botón para pedir un estimado podrías escribir lo siguiente. “Tenemos cupo para corte semanal de césped en Allentown y Bethlehem. Para una limpieza de patio en Easton, envíanos tu código postal y dos fotos del terreno. Así podemos confirmar la próxima fecha disponible”. Adapta el mensaje a tu ruta real."
+          ]
+        },
+        {
+          "heading": "¿Apareceré primero en Maps si agrego Easton?",
+          "paragraphs": [
+            "Nadie puede garantizarte ese puesto por agregar una ciudad. Google también toma en cuenta qué tan bien responde tu negocio a la búsqueda, la distancia entre el cliente y la empresa y qué tan conocida es la empresa.",
+            "Haz una prueba desde el celular. Abre el enlace de tu perfil como si necesitaras una limpieza de patio en Easton. ¿Queda claro si aceptan ese trabajo, qué datos te van a pedir y cómo solicitar una fecha? Si solo lees “Atendemos todo Lehigh Valley”, ya sabes dónde conviene empezar.",
+            "Si recibes consultas en español, prueba también el último paso. Después de tocar “Pedir un estimado”, ¿el cliente entiende qué debe escribir en el formulario y cómo le van a responder? Si el formulario está en inglés, una breve explicación en español junto al enlace puede ayudar."
+          ]
+        },
+        {
+          "heading": "Qué pedir por escrito antes de contratar una agencia",
+          "paragraphs": [
+            "Pide que separen el costo de revisar el perfil, la dirección visible y las zonas de servicio del costo de modificar tu sitio web. Para el sitio, solicita el enlace exacto de la página, el texto propuesto y los cambios al formulario. Si hay una mensualidad, pregunta qué trabajo se repetirá y qué informe recibirás.",
+            "Durante un mes, apunta de qué ciudad llegó cada consulta, qué servicio buscaba la persona, cómo te encontró y si contrató el trabajo. Si siguen llegando pedidos de corte semanal en Easton, aclara la oferta. Si llegan solicitudes de limpieza que sí te interesan pero nadie devuelve la llamada, revisa primero quién les da seguimiento.",
+            "Empieza con el análisis gratuito de Digital World Pro para revisar la página que abren tus clientes desde Google. La herramienta está en inglés. Si quieres comparar propuestas, consulta nuestros servicios de SEO local y ten a mano la cotización y tu lista de rutas para una llamada de estrategia gratuita."
+          ]
+        }
+      ]
+    }
+  },
+  {
     "id": "allentown-website-cost",
     "topic": "web-design",
     "date": "2026-12-27",
