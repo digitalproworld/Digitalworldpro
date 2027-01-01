@@ -1,5 +1,186 @@
 [
   {
+    "id": "landscaping-website-vs-facebook-lehigh-valley",
+    "topic": "web-design",
+    "date": "2027-01-01",
+    "en": {
+      "approved": true,
+      "slug": "landscaping-website-vs-facebook-lehigh-valley",
+      "title": "Landscaping Website vs. Facebook: Do Lehigh Valley Crews Need Both?",
+      "description": "Already getting lawn care referrals on Facebook or Nextdoor? Learn when a Lehigh Valley landscaping business needs a website and how to test its value.",
+      "alt": "Landscaper in a teal work jacket comparing a landscaping website on a laptop with a social media feed on a phone in a Lehigh Valley workshop.",
+      "intro": "If Facebook and Nextdoor referrals keep your landscaping schedule full with the work you want, you do not need to rush into a website. But if you want to fill a new mowing route, attract larger patio jobs, or make existing referrals easier to turn into estimates, a simple website can be worth adding. Keep your social profiles: give them a reliable place to send interested homeowners.",
+      "sections": [
+        {
+          "heading": "What would a website do that Facebook or Nextdoor cannot?",
+          "paragraphs": [
+            "Social posts are useful for sharing what your crew finished last week and letting neighbors know when you have openings. But someone referred to you today may want information that was posted months ago. On a website with a domain you control, you can organize that information by job type and keep the same useful links in your quotes, truck signage and business profiles.",
+            "Consider a Northampton mowing crew that wants more weekly accounts near existing stops. Its website could explain the mowing area and frequency, while a Facebook post announces a few spring openings. A Bethlehem hardscaping contractor could instead share a link showing completed patio projects and how a site visit works. These are hypothetical examples, not measured customer results."
+          ]
+        },
+        {
+          "heading": "Take the five-question referral test before you buy",
+          "paragraphs": [
+            "Ask someone unfamiliar with your company to start with only your business name and a phone. Give them two minutes to find these answers: (1) Do you provide the service I need? (2) Do you work in my town or ZIP code? (3) Can I see a relevant example of your work? (4) How do I request an estimate without creating a social media account? (5) When should I expect to hear back?",
+            "Record which answers they could not find and why. If your current channels supply all five and your calendar is already full, maintaining them may be enough for now. If prospective customers have to message you for the same answers repeatedly, build the website around those gaps rather than paying for pages you will not use."
+          ]
+        },
+        {
+          "heading": "How two local businesses combine their website and social presence",
+          "paragraphs": [
+            "Ruggiero Landscaping's public contact page lists the communities it serves, provides a quote-request form and offers Facebook Messenger alongside phone and email. Mengel's Outdoor Services describes its landscaping services on its website and directs visitors to Facebook for recent projects. The useful lesson is the combination of stable information and fresh updates, not any claim about which channel generates more work for those businesses.",
+            "Neither business is presented here as a Digital World Pro client. Their published pages are examples of contact and content choices, not evidence of marketing performance."
+          ]
+        },
+        {
+          "heading": "Start with a small website that supports the work you want",
+          "paragraphs": [
+            "For recurring lawn maintenance, explain the towns you really service and whether you offer weekly or other recurring visits. For hardscaping or landscape installations, explain your consultation process and show a few matching, permission-cleared project photos. For either, make the phone number easy to tap and offer a short quote form asking for name, ZIP code, requested service and a way to reply.",
+            "A real photo from your crew is usually more useful than a stock image presented as finished work. Use clear captions for the service and general area without posting a customer's private address. If you are comparing designs, our landscaping website walkthrough is an explicitly labeled fictional concept; it illustrates how services, gallery and an estimate form can fit together, not actual client results."
+          ]
+        },
+        {
+          "heading": "Connect the three channels and measure what happens",
+          "paragraphs": [
+            "Keep Facebook and Nextdoor updated where appropriate. Link potential clients to the relevant service information instead of asking them to scroll through unrelated photos. Add your own website's full URL to your verified Google Business Profile, keeping service areas and hours accurate. Google's SEO guide explains that search engines can discover and understand useful public pages, but appearing in search or ranking higher is not guaranteed.",
+            "For the first 30 days, keep a simple spreadsheet with date, town or ZIP, type of work, first discovery source, contact method, qualified or not, estimate scheduled, and job booked. Ask every new prospect how they first heard about you, even when they filled out the website form. A neighbor's recommendation followed by a web form is a social referral assisted by your site, not automatically a Google Search lead.",
+            "Compare qualified inquiries, booked estimates and booked jobs with the previous comparable period. Consider weather, seasonality and any changes in your crew's capacity. To assess your investment, compare the contribution margin from additional jobs you can reasonably attribute to the website with the site's ongoing and initial costs over the same chosen horizon. If the sample is small or attribution is uncertain, keep measuring rather than claiming a return."
+          ]
+        },
+        {
+          "heading": "What to ask a web designer before you decide",
+          "paragraphs": [
+            "Ask who controls the domain and hosting account; whether you can update your services and photos; where quote requests go; what support and renewals cost; and how form submissions and calls will be tested and tracked. Ask for a live mobile preview and test it yourself before launch. Do not purchase a complex automation system simply to replace a working contact form.",
+            "Digital World Pro in Northampton offers custom mobile-friendly website design and redesigns, with contact or booking forms and a free strategy call. Already have a site? Try the free website scan for an initial review of its mobile experience and SEO; it is an automated assessment, not a guarantee. If you only have social profiles, start with the free strategy call and bring your five-question test results. The aim is to build what your business actually needs."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Google Search Central — SEO starter guide",
+          "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+        },
+        {
+          "label": "Google Business Profile — editing website and service information",
+          "url": "https://support.google.com/business/answer/3039617?hl=en-en"
+        },
+        {
+          "label": "Ruggiero Landscaping — public contact options",
+          "url": "https://ruggierolandscapingpa.com/contact-us/"
+        },
+        {
+          "label": "Mengel's Outdoor Services — public website and Facebook link",
+          "url": "https://mengelsoutdoorservices.com/"
+        },
+        {
+          "label": "Digital World Pro — landscaping website concept walkthrough",
+          "url": "https://digitalworldpro.online/work/landscaping-website.html"
+        }
+      ],
+      "ratings": {
+        "keyword": 8,
+        "intent": 15,
+        "originality": 17,
+        "metadata": 10,
+        "headings": 5,
+        "internal": 10,
+        "sources": 5,
+        "image": 5,
+        "local": 9,
+        "schema": 5,
+        "clarity": 5
+      }
+    },
+    "es": {
+      "approved": true,
+      "slug": "pagina-web-o-facebook-jardineria-lehigh-valley",
+      "title": "¿Página web o Facebook para tu negocio de jardinería en Lehigh Valley?",
+      "description": "¿Recibes clientes por Facebook o Nextdoor? Descubre cuándo conviene tener una página web para tu negocio de jardinería en Lehigh Valley y cómo medir su valor.",
+      "alt": "Jardinero con chaqueta de trabajo color turquesa comparando una página web de jardinería en su laptop con publicaciones de redes sociales en su teléfono, en un taller de Lehigh Valley.",
+      "intro": "Si las recomendaciones de Facebook y Nextdoor mantienen tu agenda llena con los trabajos que te convienen, no tienes que pagar por una página web de inmediato. Pero si quieres ampliar tu ruta de corte de césped, conseguir proyectos de patios más grandes o facilitar las cotizaciones a clientes referidos, un sitio web sencillo puede ser una buena inversión. La idea no es abandonar tus redes, sino darles un lugar al que puedan enviar a los clientes interesados.",
+      "sections": [
+        {
+          "heading": "¿Qué puede hacer tu página web que no hacen las redes sociales?",
+          "paragraphs": [
+            "Las redes sirven para compartir fotos de trabajos recientes y avisar cuando tienes disponibilidad. El problema es que un vecino que hoy recibe una recomendación puede necesitar información que publicaste hace meses. En un sitio con un dominio bajo tu control puedes organizarla por servicio y compartir los mismos enlaces en tus cotizaciones, en la publicidad de tu camioneta y en los perfiles de tu negocio.",
+            "Imagina una cuadrilla de Northampton que quiere conseguir más clientes semanales cerca de su ruta de corte de césped. Su página puede explicar en qué zonas trabaja y con qué frecuencia, mientras una publicación anuncia los espacios disponibles en primavera. Un contratista de Bethlehem que instala patios puede compartir una página con ejemplos de trabajos y explicar cómo coordina la visita al terreno. Son casos hipotéticos, no resultados de clientes."
+          ]
+        },
+        {
+          "heading": "Haz la prueba de las cinco preguntas antes de contratar",
+          "paragraphs": [
+            "Pídele a alguien que no conozca tu empresa que busque tu negocio desde su celular, solo con el nombre. Dale dos minutos para responder: (1) ¿Ofrece el servicio que busco? (2) ¿Trabaja en mi ciudad o código ZIP? (3) ¿Puedo ver un ejemplo de ese tipo de trabajo? (4) ¿Cómo pido una cotización sin abrir una cuenta en una red social? (5) ¿Cuándo me responderán?",
+            "Anota las respuestas que no encontró y el motivo. Si tus canales actuales responden las cinco preguntas y ya tienes trabajo suficiente, mantenerlos al día puede ser lo más sensato. Si recibes una y otra vez mensajes con las mismas dudas, enfoca tu nueva página en resolverlas, en lugar de pagar por secciones que no necesitas."
+          ]
+        },
+        {
+          "heading": "Dos ejemplos de cómo se usan ambos canales en la región",
+          "paragraphs": [
+            "La página pública de contacto de Ruggiero Landscaping muestra las comunidades donde trabaja, un formulario para solicitar una cotización y la opción de usar Facebook Messenger, además del teléfono y el correo. Mengel's Outdoor Services describe sus servicios de jardinería en su sitio y remite a Facebook para ver proyectos recientes. Lo interesante es combinar información que permanece disponible con novedades que muestran el trabajo de la cuadrilla.",
+            "No presentamos estas empresas como clientes de Digital World Pro. Sus páginas públicas sirven para ilustrar distintas opciones de contacto, no para afirmar que sus campañas hayan producido determinados resultados."
+          ]
+        },
+        {
+          "heading": "Empieza con una página sencilla, enfocada en los trabajos que más te interesan",
+          "paragraphs": [
+            "Si te dedicas al mantenimiento de césped, indica las ciudades donde realmente trabajas y si haces visitas semanales u otro tipo de mantenimiento periódico. Si instalas patios, muros o jardines, explica cómo realizas la consulta inicial y muestra fotos autorizadas de trabajos similares. En ambos casos, coloca un número que se pueda marcar con un toque y un formulario corto con nombre, código ZIP, servicio solicitado y forma de contacto.",
+            "Es mejor mostrar fotografías auténticas de tu trabajo que hacer pasar imágenes de archivo por proyectos terminados. Describe el servicio y la zona general sin publicar la dirección privada de un cliente. Si estás comparando diseños, el ejemplo de jardinería de Digital World Pro es una demostración ficticia identificada como tal; muestra cómo organizar los servicios, una galería y un formulario, no resultados reales."
+          ]
+        },
+        {
+          "heading": "Conecta tus tres canales y mide los resultados",
+          "paragraphs": [
+            "Mantén actualizados Facebook y Nextdoor donde corresponda. Cuando alguien pregunte por un servicio, comparte el enlace de la información pertinente. Agrega la URL completa de tu sitio al Perfil de Negocio de Google verificado y mantén correctos tus horarios y áreas de servicio. Según la guía de SEO de Google, las páginas públicas útiles facilitan el descubrimiento y la comprensión de tu contenido, pero no garantizan que aparezca en las búsquedas ni una posición determinada.",
+            "Durante los primeros 30 días, lleva un registro sencillo con fecha, ciudad o ZIP, tipo de trabajo, cómo te conoció la persona, medio de contacto, si la consulta era adecuada, si coordinaste una visita y si se concretó el trabajo. Pregunta a cada persona cómo te encontró, aunque haya enviado un formulario. Una recomendación de un vecino que terminó en tu sitio sigue siendo una referencia social apoyada por la web; no necesariamente llegó de una búsqueda en Google.",
+            "Compara las consultas adecuadas, las visitas coordinadas y los trabajos contratados con un período anterior comparable. Ten en cuenta el clima, la temporada y la disponibilidad de tu equipo. Para evaluar el gasto, compara el margen de contribución de los trabajos adicionales que razonablemente atribuyas al sitio con sus costos iniciales y recurrentes durante el mismo plazo. Si tienes pocos datos o no puedes saber de dónde vino el cliente, sigue midiendo antes de sacar conclusiones."
+          ]
+        },
+        {
+          "heading": "Qué preguntar antes de pagar por diseño web",
+          "paragraphs": [
+            "Pregunta quién tendrá el control del dominio y del alojamiento, si podrás cambiar fotos y servicios, adónde llegan las solicitudes de cotización, cuánto costarán las renovaciones y el soporte, y cómo se comprobarán y medirán formularios y llamadas. Solicita una versión funcional para probarla desde el celular antes de publicarla. No contrates un sistema complejo de automatización solo para sustituir un formulario que ya funciona.",
+            "Digital World Pro, en Northampton, ofrece diseño y rediseño de sitios adaptados a celulares, formularios de contacto o reserva y una consulta inicial gratuita. Si ya tienes página, utiliza el análisis gratuito del sitio para revisar el funcionamiento móvil y el SEO. La herramienta está en inglés y ofrece una evaluación automatizada, no una garantía. Si solo usas redes sociales, empieza con la consulta gratuita y lleva los resultados de las cinco preguntas. Así podrás decidir qué necesita realmente tu negocio."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Google — Guía de SEO para principiantes (español)",
+          "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide?hl=es"
+        },
+        {
+          "label": "Google — Edita tu Perfil de Negocio (español)",
+          "url": "https://support.google.com/business/answer/3039617?hl=es-419"
+        },
+        {
+          "label": "Ruggiero Landscaping — opciones públicas de contacto (en inglés)",
+          "url": "https://ruggierolandscapingpa.com/contact-us/"
+        },
+        {
+          "label": "Mengel's Outdoor Services — sitio y enlace a Facebook (en inglés)",
+          "url": "https://mengelsoutdoorservices.com/"
+        },
+        {
+          "label": "Digital World Pro — demostración ficticia de jardinería (en inglés)",
+          "url": "https://digitalworldpro.online/work/landscaping-website.html"
+        }
+      ],
+      "ratings": {
+        "keyword": 7,
+        "intent": 15,
+        "originality": 17,
+        "metadata": 10,
+        "headings": 5,
+        "internal": 10,
+        "sources": 5,
+        "image": 5,
+        "local": 9,
+        "schema": 5,
+        "clarity": 5
+      }
+    }
+  },
+  {
     "id": "lehigh-valley-contractor-chatbot-estimates",
     "topic": "ai-chatbots",
     "date": "2026-12-30",
